@@ -1,3 +1,6 @@
+GET和POST是什么？HTTP协议中的两种发送请求的方法。
+HTTP是什么？HTTP是基于TCP/IP的关于数据如何在万维网中如何通信的协议。
+HTTP的底层是TCP/IP。所以GET和POST的底层也是TCP/IP，也就是说，GET/POST都是TCP链接。
 1. GET在浏览器回退时是无害的，而POST会再次提交请求。
 2. GET产生的URL地址可以被Bookmark，而POST不可以。
 3. GET请求会被浏览器主动cache，而POST不会，除非手动设置。
@@ -9,9 +12,6 @@
 9. GET参数通过URL传递，POST放在Request body中。
 
 more：
-GET和POST是什么？HTTP协议中的两种发送请求的方法。
-HTTP是什么？HTTP是基于TCP/IP的关于数据如何在万维网中如何通信的协议。
-HTTP的底层是TCP/IP。所以GET和POST的底层也是TCP/IP，也就是说，GET/POST都是TCP链接。
 由于HTTP的规定和浏览器/服务器的限制，导致他们在应用过程中体现出一些不同。 
 GET和POST还有一个重大区别，简单的说：
 GET产生一个TCP数据包；POST产生两个TCP数据包。
